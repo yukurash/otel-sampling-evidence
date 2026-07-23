@@ -15,12 +15,28 @@ const env = loadEnv();
 const args = process.argv.slice(2);
 const get = (f, d) => (args.includes(f) ? args[args.indexOf(f) + 1] : d);
 
+// 実際にこの org でデータが返るものだけを使う。
+//
+// 当初は sf.org.apm.numTracesReceived / numTroubleshootingMetricSets /
+// numMonitoringMetricSets を使うつもりだったが、**この org（Free Edition, jp0）
+// では1点も返らなかった**。名前を変えて試しても同じ。
+// 代わりに、メトリクス側の org カウンタが使える。
+//   numDatapointsReceived    … 受け取った datapoint 数
+//   numMetricTimeSeriesCreated … 新しく作られた MTS 数（課金の単位）
+// span_metrics コネクタが吐くメトリクスはここに乗るので、
+// 「送信（span）を減らしたとき、メトリクス側がどれだけ減るか」を比べられる。
 const METRICS = [
-  "sf.org.apm.numTracesReceived",       // 受け取ったトレース数（送信側）
-  "sf.org.apm.numSpansReceived",        // 受け取った span 数（送信側）
-  "sf.org.apm.numSpanBytesReceived",    // 受け取ったバイト数（送信側）
-  "sf.org.apm.numTroubleshootingMetricSets", // TMS（課金側）
-  "sf.org.apm.numMonitoringMetricSets",      // MMS（課金側）
+  "sf.org.apm.numSpansReceived",       // 送信側: 受け取った span 数
+  "sf.org.apm.numSpanBytesReceived",   // 送信側: 受け取ったバイト数
+  "sf.org.numDatapointsReceived",      // メトリクス側: datapoint 数
+  "sf.org.numMetricTimeSeriesCreated", // メトリクス側: 新規 MTS 数（課金の単位）
+];
+
+// 参考: この org では返らなかったもの（記事に「測れなかった」と書くため記録する）
+export const UNAVAILABLE = [
+  "sf.org.apm.numTracesReceived",
+  "sf.org.apm.numTroubleshootingMetricSets",
+  "sf.org.apm.numMonitoringMetricSets",
 ];
 
 async function fetchMetric(metric, startMs, stopMs) {

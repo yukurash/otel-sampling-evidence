@@ -90,7 +90,7 @@ const esrSeries = [
 if (esrSeries.length) {
   const svg = chart({
     title: "サンプリング率と、根因を断定できる証拠が残る割合",
-    subtitle: "点＝実測（ひげは95%CI）／実線＝実測した k から計算した予測 1-(1-p)^k",
+    subtitle: "点＝実測（ひげは95%CI）／実線＝インシデントごとの実測 k から計算した予測",
     series: esrSeries,
     yLabel: "証拠生存率 ESR",
   });
@@ -107,7 +107,7 @@ const ferSeries = [
 if (ferSeries.length) {
   const svg = chart({
     title: "「他では起きていない」が偽のまま成立してしまう割合",
-    subtitle: "点＝実測（ひげは95%CI）／実線＝対照の本数 m から計算した予測 (1-p)^m",
+    subtitle: "点＝実測（ひげは95%CI）／実線＝予測 (1-(1-p)^k)×(1-p)^m。エラー側の証拠が残り、かつ対照が全部消える確率",
     series: ferSeries,
     yLabel: "偽証拠率 FER",
   });

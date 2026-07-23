@@ -1,0 +1,109 @@
+{
+  "ledger": "C:\\Users\\yukurash\\claude\\otel-sampling-evidence\\ledger-A",
+  "tags": {
+    "demo.product.id": {
+      "totalValues": 10,
+      "byCondition": {
+        "A": {
+          "kept": 10,
+          "lost": 0,
+          "lostValues": [],
+          "spansIn": 5949,
+          "spansOut": 5949
+        },
+        "p50": {
+          "kept": 10,
+          "lost": 0,
+          "lostValues": [],
+          "spansIn": 5949,
+          "spansOut": 2913
+        },
+        "p25": {
+          "kept": 10,
+          "lost": 0,
+          "lostValues": [],
+          "spansIn": 5949,
+          "spansOut": 1396
+        },
+        "p10": {
+          "kept": 10,
+          "lost": 0,
+          "lostValues": [],
+          "spansIn": 5949,
+          "spansOut": 492
+        },
+        "p05": {
+          "kept": 10,
+          "lost": 0,
+          "lostValues": [],
+          "spansIn": 5949,
+          "spansOut": 231
+        },
+        "p01": {
+          "kept": 9,
+          "lost": 1,
+          "lostValues": [
+            "HQTGWGPNH4"
+          ],
+          "spansIn": 5949,
+          "spansOut": 32
+        },
+        "tail": {
+          "kept": 10,
+          "lost": 0,
+          "lostValues": [],
+          "spansIn": 5949,
+          "spansOut": 1703
+        }
+      }
+    }
+  },
+  "perIncident": {
+    "demo.product.id": {
+      "byCondition": {
+        "A": {
+          "incidents": 40,
+          "meanValuesPresent": 9.6,
+          "meanValuesLost": 0,
+          "lostRate": 0
+        },
+        "p50": {
+          "incidents": 40,
+          "meanValuesPresent": 9.6,
+          "meanValuesLost": 0.925,
+          "lostRate": 0.09635416666666667
+        },
+        "p25": {
+          "incidents": 40,
+          "meanValuesPresent": 9.6,
+          "meanValuesLost": 2.875,
+          "lostRate": 0.2994791666666667
+        },
+        "p10": {
+          "incidents": 40,
+          "meanValuesPresent": 9.6,
+          "meanValuesLost": 5.675,
+          "lostRate": 0.5911458333333334
+        },
+        "p05": {
+          "incidents": 40,
+          "meanValuesPresent": 9.6,
+          "meanValuesLost": 7.55,
+          "lostRate": 0.7864583333333334
+        },
+        "p01": {
+          "incidents": 40,
+          "meanValuesPresent": 9.6,
+          "meanValuesLost": 9.125,
+          "lostRate": 0.9505208333333334
+        },
+        "tail": {
+          "incidents": 40,
+          "meanValuesPresent": 9.6,
+          "meanValuesLost": 1.75,
+          "lostRate": 0.18229166666666666
+        }
+      }
+    }
+  }
+}
