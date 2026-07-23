@@ -23,7 +23,9 @@ for (const runKey of ["A", "B"]) {
   if (!ci) continue;
   for (const [name, m] of Object.entries(ci.metrics)) {
     if (m.n === 0) continue;
-    const key = `${name}`;
+    // 同じ指標が両方のランで出るので、ランで名前を分ける。
+    // ESR(E1) は run A（決済100%失敗）と run B（75%失敗）で条件が違う。
+    const key = `${name}@${runKey}`;
     curve.kMedian[key] = m.kMedian;
     curve.measured[key] = Object.entries(m.byCondition)
       .filter(([c]) => c in P_OF)
