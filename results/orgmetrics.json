@@ -149,5 +149,41 @@
         "max": 101.9054054054054
       }
     }
+  },
+  "p10-after": {
+    "label": "p10-after",
+    "startMs": 1784793373381,
+    "stopMs": 1784794093576,
+    "fetchedAt": "2026-07-23T08:09:43.933Z",
+    "metrics": {
+      "sf.org.apm.numSpansReceived": {
+        "metric": "sf.org.apm.numSpansReceived",
+        "points": 13,
+        "sum": 713,
+        "mean": 54.84615384615385,
+        "max": 93
+      },
+      "sf.org.apm.numSpanBytesReceived": {
+        "metric": "sf.org.apm.numSpanBytesReceived",
+        "points": 13,
+        "sum": 580080,
+        "mean": 44621.53846153846,
+        "max": 70672
+      },
+      "sf.org.numDatapointsReceived": {
+        "metric": "sf.org.numDatapointsReceived",
+        "points": 13,
+        "sum": 112078,
+        "mean": 8621.384615384615,
+        "max": 9268
+      },
+      "sf.org.numMetricTimeSeriesCreated": {
+        "metric": "sf.org.numMetricTimeSeriesCreated",
+        "points": 13,
+        "sum": 245.58626710620715,
+        "mean": 18.89125131586209,
+        "max": 112.45747126436783
+      }
+    }
   }
 }

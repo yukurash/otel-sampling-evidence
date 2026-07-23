@@ -1,0 +1,42 @@
+# Phase 4 追加条件: サンプラを span_metrics の **後ろ** に置く。
+#
+# extras-splunk-p10.yml はサンプラを span_metrics より前に置いていた。
+# こちらは逆で、メトリクスは全量のまま作り、トレースだけ間引いて送る。
+#
+#   traces          … 全量。span_metrics に渡しつつ、forward で次段へ
+#   traces/sampled  … サンプラを通してから Splunk APM へ
+#   metrics         … span_metrics の出力（全量ベース）を Splunk へ
+#
+# 狙いは「不在証明をメトリクスで担保する」こと。
+# 「成功したリクエストが1本もない」という判断は、間引かれたトレースを
+# 数えても意味がない。全量ベースのメトリクスなら、その本数は正しく残る。
+exporters:
+  signalfx:
+    access_token: "${env:SPLUNK_ACCESS_TOKEN}"
+    realm: "${env:SPLUNK_REALM}"
+    sync_host_metadata: true
+  otlphttp/splunk:
+    traces_endpoint: "https://ingest.${env:SPLUNK_REALM}.signalfx.com/v2/trace/otlp"
+    headers:
+      X-SF-Token: "${env:SPLUNK_ACCESS_TOKEN}"
+
+connectors:
+  forward/tosample: {}
+
+processors:
+  probabilistic_sampler/p10:
+    sampling_percentage: 10
+    mode: proportional
+    sampling_precision: 4
+    fail_closed: true
+
+service:
+  pipelines:
+    traces:
+      exporters: [span_metrics, forward/tosample]
+    traces/sampled:
+      receivers: [forward/tosample]
+      processors: [probabilistic_sampler/p10]
+      exporters: [otlphttp/splunk]
+    metrics:
+      exporters: [signalfx]
