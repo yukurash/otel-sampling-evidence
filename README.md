@@ -30,17 +30,83 @@ OpenTelemetry のトレースをサンプリングしたとき、**「根因を�
 
 証拠セットは3類型（単一トレース型 / 不在証明型 / 傾向型）を `evidence/definitions.md` に事前定義してある。
 
+## 実測した結果
+
+40インシデント（+障害なしの対照4）× 2ラン。ノイズ区間での誤検出は0件。
+
+**証拠がどれだけ残るか**
+
+| 条件 | 単一トレース型 k=4 | 不在証明型 k=5, m=25 |
+|---|---|---|
+| 全量 | 100% | 100% |
+| 10% | **41.0%** [26.3, 57.5] | **43.6%** [30.0, 57.5] |
+| 1% | 10.3% [2.5, 20.5] | 2.6% [0.0, 7.7] |
+| tail_sampling | **100%** | **100%** |
+
+`1-(1-p)^k` から計算した予測は、すべてのサンプリング率で95%CIの中に入った。
+
+**偽の証拠が生まれる割合**
+
+| 条件 | 対照 m=2 | 対照 m=25 |
+|---|---|---|
+| 50% | **21.2%** | 0% |
+| 10% | **30.3%** | 2.6% |
+| 5% | **36.4%** | 5.1% |
+| 1% | 9.1% | 5.1% |
+| tail_sampling | **0%** | **0%** |
+
+同じ型の証拠でも、対照の本数だけで 5% と 36% に分かれる。
+また偽証拠は**途中で最大**になる。絞りすぎるとエラー側の証拠も消えるので、
+人は「見えない」と気づくだけで誤った断定をしないため。
+
+**tag の値が一覧から消える割合（`demo.product.id`、10種類）**
+
+| 条件 | 1時間まとめて | 障害区間45秒ごと |
+|---|---|---|
+| 10% | 0 / 10 | **5.7（59.1%）** |
+| tail_sampling | 0 / 10 | 1.8（18.2%） |
+
+**Splunk 側（12分 × 3条件）**
+
+| 条件 | span 受信 | datapoint 受信 | 新規 MTS |
+|---|---|---|---|
+| 全量 | 8,220 | 103,126 | 220 |
+| 10% | 819（90.0%減） | 88,778（**13.9%減**） | 203（7.7%減） |
+| tail | 3,263（60.3%減） | 105,140（**-2.0%**） | 217（1.4%減） |
+
+送信を9割減らしてもメトリクス側は14%しか減らない。系列の数はサンプリングでは減らないため。
+
+> この org（Free Edition, jp0）では `sf.org.apm.numTroubleshootingMetricSets` /
+> `numMonitoringMetricSets` / `numTracesReceived` が1点も返らないので、
+> TMS 単位の課金側は測れていない。金額も扱わない。
+
 ## 使い方
 
 ```bash
-cp .env.example .env    # SPLUNK_ACCESS_TOKEN と OTEL_DEMO_DIR を埋める
-node scripts/preflight.mjs           # 疎通確認（Docker / demo / Splunk トークン）
-node scripts/stack.mjs up            # OTel Demo + 台帳パイプラインを起動
-node scripts/inject.mjs --calibrate  # 予行 5分。k の分布を見て負荷を決める
-node scripts/inject.mjs --run e1     # 本計測
-node scripts/judge.mjs               # 台帳 → k / m / ESR / FER
-node scripts/bootstrap.mjs           # クラスタブートストラップ95%CI（Wilson 併記）
-node scripts/figures.mjs             # 図表データを results/ に出力
+cp .env.example .env                  # SPLUNK_ACCESS_TOKEN と OTEL_DEMO_DIR を埋める
+node scripts/stack.mjs up             # OTel Demo + 台帳パイプラインを起動
+node scripts/inject.mjs --calibrate --run A   # 予行。k の分布を見て負荷を決める
+node scripts/probe.mjs --attr demo.product.id # 台帳の中身を覗く（証拠セットの条文を書くとき）
+
+node scripts/inject.mjs --run A --incidents 40 --noise 4   # 本計測（E1 + 不在証明・対照多）
+node scripts/inject.mjs --run B --incidents 40 --noise 4   # 本計測（不在証明・対照少）
+
+node scripts/judge.mjs --run A        # 台帳 → k / m / ESR / FER
+node scripts/bootstrap.mjs --run A    # クラスタブートストラップ95%CI（Wilson 併記）
+node scripts/tag-values.mjs --ledger ledger-A --run A --tag demo.product.id
+node scripts/verify-assumption.mjs --cond p10   # 前提（トレース単位の一貫性）の検算
+node scripts/figures.mjs && node scripts/render-charts.mjs
+
+# Splunk 側（1条件ずつ逐次で送る）
+node scripts/splunk-run.mjs --cond A --minutes 12
+node scripts/splunk-run.mjs --cond p10 --minutes 12
+node scripts/splunk-run.mjs --cond tail --minutes 12
+```
+
+ラン間で台帳を退避する。Collector が掴んでいるので、止めてから移すこと。
+
+```bash
+docker stop otel-collector && mv ledger ledger-A && mkdir ledger && docker start otel-collector
 ```
 
 ## 検証環境

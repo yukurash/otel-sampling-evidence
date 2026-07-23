@@ -7,6 +7,7 @@ article/
 
 # 台帳（生データ。1ランで数GBになる）
 ledger/
+ledger-*/
 
 # 解析の中間生成物
 results/raw/
