@@ -1,0 +1,126 @@
+# ────────────────────────────────────────────────────────────────────────
+# 並列サンプラ台帳パイプライン
+#
+# OpenTelemetry Demo の Collector に「足す」設定。demo は
+#   --config=otelcol-config.yml --config=otelcol-config-extras.yml
+# の順にロードし、後勝ちでマージする。
+# ⚠ マップはマージされるが、**リスト（配列）は置換**される。
+#    そのため service.pipelines.traces.exporters は base の内容を含めて書き直す。
+#
+# 構成:
+#   traces        … 全量。入口台帳に落としつつ forward/fanout へ渡す
+#   traces/<cond> … forward から受け、それぞれのサンプラを通して出口台帳に落とす
+#
+# forward connector は「exporter として1回、receiver として複数回」使うと
+# ファンアウトする。これで同一のトレースストリームを7条件が同時に見る。
+# ＝ 条件間が完全なペアになり、順序効果の統制が不要になる。
+# ────────────────────────────────────────────────────────────────────────
+
+connectors:
+  forward/fanout: {}
+
+exporters:
+  # 入口台帳: サンプラを通す前の全量。分母・k・ground truth はここから作る
+  file/ingress:
+    path: /ledger/ingress.jsonl
+    format: json
+    flush_interval: 1s
+
+  # 出口台帳: 各サンプラを通した後に実際に送出されるもの
+  file/egress_A:    { path: /ledger/egress_A.jsonl,    format: json, flush_interval: 1s }
+  file/egress_p01:  { path: /ledger/egress_p01.jsonl,  format: json, flush_interval: 1s }
+  file/egress_p05:  { path: /ledger/egress_p05.jsonl,  format: json, flush_interval: 1s }
+  file/egress_p10:  { path: /ledger/egress_p10.jsonl,  format: json, flush_interval: 1s }
+  file/egress_p25:  { path: /ledger/egress_p25.jsonl,  format: json, flush_interval: 1s }
+  file/egress_p50:  { path: /ledger/egress_p50.jsonl,  format: json, flush_interval: 1s }
+  file/egress_tail: { path: /ledger/egress_tail.jsonl, format: json, flush_interval: 1s }
+
+processors:
+  # mode: proportional は tracestate の R値（無ければ traceID 下位56bit）を使う
+  # 一貫サンプリング。同一トレースの span は全部残るか全部落ちるかのどちらか。
+  # fail_closed: true = ランダム性が取れない span は落とす（＝計測を甘くしない）
+  probabilistic_sampler/p01:
+    sampling_percentage: 1
+    mode: proportional
+    sampling_precision: 4
+    fail_closed: true
+  probabilistic_sampler/p05:
+    sampling_percentage: 5
+    mode: proportional
+    sampling_precision: 4
+    fail_closed: true
+  probabilistic_sampler/p10:
+    sampling_percentage: 10
+    mode: proportional
+    sampling_precision: 4
+    fail_closed: true
+  probabilistic_sampler/p25:
+    sampling_percentage: 25
+    mode: proportional
+    sampling_precision: 4
+    fail_closed: true
+  probabilistic_sampler/p50:
+    sampling_percentage: 50
+    mode: proportional
+    sampling_precision: 4
+    fail_closed: true
+
+  # よくある「エラーと遅いのは全部残す、それ以外は間引く」構成
+  tail_sampling:
+    decision_wait: 10s
+    num_traces: 100000
+    expected_new_traces_per_sec: 300
+    policies:
+      - name: keep-errors
+        type: status_code
+        status_code: { status_codes: [ERROR] }
+      - name: keep-slow
+        type: latency
+        latency: { threshold_ms: 500 }
+      - name: sample-the-rest
+        type: probabilistic
+        probabilistic: { sampling_percentage: 5 }
+
+service:
+  pipelines:
+    # ── 入口（全量）──────────────────────────────────────────────
+    # receivers/processors は base から継承。exporters だけ置換する。
+    traces:
+      exporters: [span_metrics, file/ingress, forward/fanout]
+
+    # ── 出口（条件ごと）──────────────────────────────────────────
+    # 条件A: サンプラ無し。定義上 ESR=100% になるので判定スクリプトの検算に使う
+    traces/A:
+      receivers: [forward/fanout]
+      processors: []
+      exporters: [file/egress_A]
+
+    traces/p01:
+      receivers: [forward/fanout]
+      processors: [probabilistic_sampler/p01]
+      exporters: [file/egress_p01]
+
+    traces/p05:
+      receivers: [forward/fanout]
+      processors: [probabilistic_sampler/p05]
+      exporters: [file/egress_p05]
+
+    traces/p10:
+      receivers: [forward/fanout]
+      processors: [probabilistic_sampler/p10]
+      exporters: [file/egress_p10]
+
+    traces/p25:
+      receivers: [forward/fanout]
+      processors: [probabilistic_sampler/p25]
+      exporters: [file/egress_p25]
+
+    traces/p50:
+      receivers: [forward/fanout]
+      processors: [probabilistic_sampler/p50]
+      exporters: [file/egress_p50]
+
+    traces/tail:
+      receivers: [forward/fanout]
+      processors: [tail_sampling]
+      exporters: [file/egress_tail]
