@@ -1,0 +1,153 @@
+{
+  "_probe": {
+    "label": "_probe",
+    "startMs": 1784789834545,
+    "stopMs": 1784790434545,
+    "fetchedAt": "2026-07-23T07:07:14.822Z",
+    "metrics": {
+      "sf.org.apm.numTracesReceived": {
+        "metric": "sf.org.apm.numTracesReceived",
+        "points": 0,
+        "sum": 0,
+        "mean": null,
+        "max": null
+      },
+      "sf.org.apm.numSpansReceived": {
+        "metric": "sf.org.apm.numSpansReceived",
+        "points": 7,
+        "sum": 3954,
+        "mean": 564.8571428571429,
+        "max": 732
+      },
+      "sf.org.apm.numSpanBytesReceived": {
+        "metric": "sf.org.apm.numSpanBytesReceived",
+        "points": 7,
+        "sum": 2547450,
+        "mean": 363921.4285714286,
+        "max": 475460
+      },
+      "sf.org.apm.numTroubleshootingMetricSets": {
+        "metric": "sf.org.apm.numTroubleshootingMetricSets",
+        "points": 0,
+        "sum": 0,
+        "mean": null,
+        "max": null
+      },
+      "sf.org.apm.numMonitoringMetricSets": {
+        "metric": "sf.org.apm.numMonitoringMetricSets",
+        "points": 0,
+        "sum": 0,
+        "mean": null,
+        "max": null
+      }
+    }
+  },
+  "A": {
+    "label": "A",
+    "startMs": 1784790076343,
+    "stopMs": 1784790796468,
+    "fetchedAt": "2026-07-23T07:14:46.834Z",
+    "metrics": {
+      "sf.org.apm.numSpansReceived": {
+        "metric": "sf.org.apm.numSpansReceived",
+        "points": 13,
+        "sum": 8220,
+        "mean": 632.3076923076923,
+        "max": 889
+      },
+      "sf.org.apm.numSpanBytesReceived": {
+        "metric": "sf.org.apm.numSpanBytesReceived",
+        "points": 13,
+        "sum": 5229737,
+        "mean": 402287.46153846156,
+        "max": 558575
+      },
+      "sf.org.numDatapointsReceived": {
+        "metric": "sf.org.numDatapointsReceived",
+        "points": 13,
+        "sum": 103126,
+        "mean": 7932.7692307692305,
+        "max": 8888
+      },
+      "sf.org.numMetricTimeSeriesCreated": {
+        "metric": "sf.org.numMetricTimeSeriesCreated",
+        "points": 13,
+        "sum": 220.39256050322226,
+        "mean": 16.95327388486325,
+        "max": 109.15992647058823
+      }
+    }
+  },
+  "p10": {
+    "label": "p10",
+    "startMs": 1784790923720,
+    "stopMs": 1784791643834,
+    "fetchedAt": "2026-07-23T07:28:54.209Z",
+    "metrics": {
+      "sf.org.apm.numSpansReceived": {
+        "metric": "sf.org.apm.numSpansReceived",
+        "points": 13,
+        "sum": 819,
+        "mean": 63,
+        "max": 331
+      },
+      "sf.org.apm.numSpanBytesReceived": {
+        "metric": "sf.org.apm.numSpanBytesReceived",
+        "points": 13,
+        "sum": 618806,
+        "mean": 47600.46153846154,
+        "max": 214442
+      },
+      "sf.org.numDatapointsReceived": {
+        "metric": "sf.org.numDatapointsReceived",
+        "points": 13,
+        "sum": 88778,
+        "mean": 6829.076923076923,
+        "max": 7920
+      },
+      "sf.org.numMetricTimeSeriesCreated": {
+        "metric": "sf.org.numMetricTimeSeriesCreated",
+        "points": 13,
+        "sum": 203.37831168831167,
+        "mean": 15.644485514485513,
+        "max": 97.37142857142857
+      }
+    }
+  },
+  "tail": {
+    "label": "tail",
+    "startMs": 1784791767773,
+    "stopMs": 1784792487880,
+    "fetchedAt": "2026-07-23T07:42:58.153Z",
+    "metrics": {
+      "sf.org.apm.numSpansReceived": {
+        "metric": "sf.org.apm.numSpansReceived",
+        "points": 13,
+        "sum": 3263,
+        "mean": 251,
+        "max": 508
+      },
+      "sf.org.apm.numSpanBytesReceived": {
+        "metric": "sf.org.apm.numSpanBytesReceived",
+        "points": 13,
+        "sum": 2754457,
+        "mean": 211881.3076923077,
+        "max": 406858
+      },
+      "sf.org.numDatapointsReceived": {
+        "metric": "sf.org.numDatapointsReceived",
+        "points": 13,
+        "sum": 105140,
+        "mean": 8087.692307692308,
+        "max": 8550
+      },
+      "sf.org.numMetricTimeSeriesCreated": {
+        "metric": "sf.org.numMetricTimeSeriesCreated",
+        "points": 13,
+        "sum": 217.34203746899396,
+        "mean": 16.718618266845688,
+        "max": 101.9054054054054
+      }
+    }
+  }
+}

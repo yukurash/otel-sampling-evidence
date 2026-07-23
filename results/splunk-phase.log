@@ -1,0 +1,57 @@
+=== A ===
+条件 A で 12 分。Collector を差し替えます。
+extras : C:\Users\yukurash\claude\otel-sampling-evidence\collector\extras-splunk-A.yml
+$ docker compose -f C:/Users/yukurash/claude/splunk-ai-oncall/opentelemetry-demo/compose.yaml -f C:/Users/yukurash/claude/otel-sampling-evidence/compose.ledger.yml up -d --force-recreate --no-deps otel-collector
+ Container otel-collector Recreate 
+ Container otel-collector Recreated 
+ Container otel-collector Starting 
+ Container otel-collector Started 
+計測開始 2026-07-23T07:01:16.343Z
+計測終了 2026-07-23T07:13:16.468Z
+org メトリクスの集計を待って 90 秒...
+sf.org.apm.numSpansReceived                   sum=8220 mean=632.3 (13 pts)
+sf.org.apm.numSpanBytesReceived               sum=5229737 mean=402287.5 (13 pts)
+sf.org.numDatapointsReceived                  sum=103126 mean=7932.8 (13 pts)
+sf.org.numMetricTimeSeriesCreated             sum=220.39256050322226 mean=17.0 (13 pts)
+
+書き出し: results/orgmetrics.json [A]
+
+条件 A 完了。Splunk UI で見る窓: 2026-07-23T07:01:16.343Z .. 2026-07-23T07:13:16.468Z
+=== p10 ===
+条件 p10 で 12 分。Collector を差し替えます。
+extras : C:\Users\yukurash\claude\otel-sampling-evidence\collector\extras-splunk-p10.yml
+$ docker compose -f C:/Users/yukurash/claude/splunk-ai-oncall/opentelemetry-demo/compose.yaml -f C:/Users/yukurash/claude/otel-sampling-evidence/compose.ledger.yml up -d --force-recreate --no-deps otel-collector
+ Container otel-collector Recreate 
+ Container otel-collector Recreated 
+ Container otel-collector Starting 
+ Container otel-collector Started 
+計測開始 2026-07-23T07:15:23.720Z
+計測終了 2026-07-23T07:27:23.834Z
+org メトリクスの集計を待って 90 秒...
+sf.org.apm.numSpansReceived                   sum=819 mean=63.0 (13 pts)
+sf.org.apm.numSpanBytesReceived               sum=618806 mean=47600.5 (13 pts)
+sf.org.numDatapointsReceived                  sum=88778 mean=6829.1 (13 pts)
+sf.org.numMetricTimeSeriesCreated             sum=203.37831168831167 mean=15.6 (13 pts)
+
+書き出し: results/orgmetrics.json [p10]
+
+条件 p10 完了。Splunk UI で見る窓: 2026-07-23T07:15:23.720Z .. 2026-07-23T07:27:23.834Z
+=== tail ===
+条件 tail で 12 分。Collector を差し替えます。
+extras : C:\Users\yukurash\claude\otel-sampling-evidence\collector\extras-splunk-tail.yml
+$ docker compose -f C:/Users/yukurash/claude/splunk-ai-oncall/opentelemetry-demo/compose.yaml -f C:/Users/yukurash/claude/otel-sampling-evidence/compose.ledger.yml up -d --force-recreate --no-deps otel-collector
+ Container otel-collector Recreate 
+ Container otel-collector Recreated 
+ Container otel-collector Starting 
+ Container otel-collector Started 
+計測開始 2026-07-23T07:29:27.773Z
+計測終了 2026-07-23T07:41:27.880Z
+org メトリクスの集計を待って 90 秒...
+sf.org.apm.numSpansReceived                   sum=3263 mean=251.0 (13 pts)
+sf.org.apm.numSpanBytesReceived               sum=2754457 mean=211881.3 (13 pts)
+sf.org.numDatapointsReceived                  sum=105140 mean=8087.7 (13 pts)
+sf.org.numMetricTimeSeriesCreated             sum=217.34203746899396 mean=16.7 (13 pts)
+
+書き出し: results/orgmetrics.json [tail]
+
+条件 tail 完了。Splunk UI で見る窓: 2026-07-23T07:29:27.773Z .. 2026-07-23T07:41:27.880Z
