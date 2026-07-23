@@ -9,6 +9,7 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { REPO_ROOT } from "./lib/env.mjs";
+import { predictByIncident } from "./lib/predict.mjs";
 
 const P_OF = { A: 1.0, p50: 0.5, p25: 0.25, p10: 0.1, p05: 0.05, p01: 0.01 };
 const load = (f) => (existsSync(resolve(REPO_ROOT, "results", f)) ? JSON.parse(readFileSync(resolve(REPO_ROOT, "results", f), "utf8")) : null);
@@ -16,7 +17,7 @@ const load = (f) => (existsSync(resolve(REPO_ROOT, "results", f)) ? JSON.parse(r
 const out = { generatedAt: new Date().toISOString(), figures: {} };
 
 // ── 図1: ESR-vs-p 曲線（実測点 + k からの予測曲線）─────────────
-const curve = { measured: {}, predicted: {}, tail: {}, kMedian: {} };
+const curve = { measured: {}, predicted: {}, tail: {}, kMedian: {}, mMedian: {} };
 for (const runKey of ["A", "B"]) {
   const ci = load(`ci-${runKey}.json`);
   if (!ci) continue;
@@ -28,15 +29,15 @@ for (const runKey of ["A", "B"]) {
       .filter(([c]) => c in P_OF)
       .map(([c, r]) => ({ p: P_OF[c] * 100, value: r.point, lo: r.lo, hi: r.hi, n: r.n }))
       .sort((a, b) => a.p - b.p);
-    const isFer = name.startsWith("FER");
-    // 予測曲線は 0.5% 刻みで滑らかに引く
+    // 予測曲線は 0.5% 刻みで滑らかに引く。
+    // 代表値の k を1つ入れるのではなく、**インシデントごとの k / m で計算して平均**する。
+    curve.mMedian[key] = m.mMedian;
     curve.predicted[key] = [];
     for (let pct = 0.5; pct <= 100; pct += 0.5) {
       const p = pct / 100;
-      const k = m.kMedian;
       curve.predicted[key].push({
         p: pct,
-        value: isFer ? Math.pow(1 - p, k) : 1 - Math.pow(1 - p, k),
+        value: predictByIncident(name, p, m.kValues, m.mValues),
       });
     }
     const t = m.byCondition.tail;
