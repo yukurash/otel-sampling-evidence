@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-23T07:43:52.797Z",
+  "generatedAt": "2026-07-23T08:14:22.348Z",
   "figures": {
     "esrCurve": {
       "measured": {
@@ -4869,6 +4869,24 @@
         "sf.org.numMetricTimeSeriesCreated": {
           "sum": 217.34203746899396,
           "reductionVsA": 0.013841315819658528
+        }
+      },
+      "p10-after": {
+        "sf.org.apm.numSpansReceived": {
+          "sum": 713,
+          "reductionVsA": 0.9132603406326034
+        },
+        "sf.org.apm.numSpanBytesReceived": {
+          "sum": 580080,
+          "reductionVsA": 0.8890804642757371
+        },
+        "sf.org.numDatapointsReceived": {
+          "sum": 112078,
+          "reductionVsA": -0.08680643096794216
+        },
+        "sf.org.numMetricTimeSeriesCreated": {
+          "sum": 245.58626710620715,
+          "reductionVsA": -0.1143128722015847
         }
       }
     }

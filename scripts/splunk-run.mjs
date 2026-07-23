@@ -23,9 +23,10 @@ const EXTRAS = {
   A: "collector/extras-splunk-A.yml",
   p10: "collector/extras-splunk-p10.yml",
   tail: "collector/extras-splunk-tail.yml",
+  "p10-after": "collector/extras-splunk-p10-after.yml",
 };
 if (!EXTRAS[cond]) {
-  console.error(`--cond は A | p10 | tail`);
+  console.error(`--cond は A | p10 | p10-after | tail`);
   process.exit(2);
 }
 

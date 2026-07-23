@@ -1,0 +1,18 @@
+条件 p10-after で 12 分。Collector を差し替えます。
+extras : C:\Users\yukurash\claude\otel-sampling-evidence\collector\extras-splunk-p10-after.yml
+$ docker compose -f C:/Users/yukurash/claude/splunk-ai-oncall/opentelemetry-demo/compose.yaml -f C:/Users/yukurash/claude/otel-sampling-evidence/compose.ledger.yml up -d --force-recreate --no-deps otel-collector
+ Container otel-collector Recreate 
+ Container otel-collector Recreated 
+ Container otel-collector Starting 
+ Container otel-collector Started 
+計測開始 2026-07-23T07:56:13.381Z
+計測終了 2026-07-23T08:08:13.576Z
+org メトリクスの集計を待って 90 秒...
+sf.org.apm.numSpansReceived                   sum=713 mean=54.8 (13 pts)
+sf.org.apm.numSpanBytesReceived               sum=580080 mean=44621.5 (13 pts)
+sf.org.numDatapointsReceived                  sum=112078 mean=8621.4 (13 pts)
+sf.org.numMetricTimeSeriesCreated             sum=245.58626710620715 mean=18.9 (13 pts)
+
+書き出し: results/orgmetrics.json [p10-after]
+
+条件 p10-after 完了。Splunk UI で見る窓: 2026-07-23T07:56:13.381Z .. 2026-07-23T08:08:13.576Z
