@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-23T07:01:09.443Z",
+  "generatedAt": "2026-07-23T07:43:52.797Z",
   "figures": {
     "esrCurve": {
       "measured": {
@@ -4792,6 +4792,84 @@
         "e1": 0,
         "e2_err": 0,
         "e3": 0
+      }
+    },
+    "splunkReduction": {
+      "_probe": {
+        "sf.org.apm.numTracesReceived": {
+          "sum": 0,
+          "reductionVsA": null
+        },
+        "sf.org.apm.numSpansReceived": {
+          "sum": 3954,
+          "reductionVsA": 0.518978102189781
+        },
+        "sf.org.apm.numSpanBytesReceived": {
+          "sum": 2547450,
+          "reductionVsA": 0.5128913748435151
+        },
+        "sf.org.apm.numTroubleshootingMetricSets": {
+          "sum": 0,
+          "reductionVsA": null
+        },
+        "sf.org.apm.numMonitoringMetricSets": {
+          "sum": 0,
+          "reductionVsA": null
+        }
+      },
+      "A": {
+        "sf.org.apm.numSpansReceived": {
+          "sum": 8220,
+          "reductionVsA": 0
+        },
+        "sf.org.apm.numSpanBytesReceived": {
+          "sum": 5229737,
+          "reductionVsA": 0
+        },
+        "sf.org.numDatapointsReceived": {
+          "sum": 103126,
+          "reductionVsA": 0
+        },
+        "sf.org.numMetricTimeSeriesCreated": {
+          "sum": 220.39256050322226,
+          "reductionVsA": 0
+        }
+      },
+      "p10": {
+        "sf.org.apm.numSpansReceived": {
+          "sum": 819,
+          "reductionVsA": 0.9003649635036497
+        },
+        "sf.org.apm.numSpanBytesReceived": {
+          "sum": 618806,
+          "reductionVsA": 0.8816755029937452
+        },
+        "sf.org.numDatapointsReceived": {
+          "sum": 88778,
+          "reductionVsA": 0.1391307720652406
+        },
+        "sf.org.numMetricTimeSeriesCreated": {
+          "sum": 203.37831168831167,
+          "reductionVsA": 0.07719974202424051
+        }
+      },
+      "tail": {
+        "sf.org.apm.numSpansReceived": {
+          "sum": 3263,
+          "reductionVsA": 0.6030413625304136
+        },
+        "sf.org.apm.numSpanBytesReceived": {
+          "sum": 2754457,
+          "reductionVsA": 0.4733086960204691
+        },
+        "sf.org.numDatapointsReceived": {
+          "sum": 105140,
+          "reductionVsA": -0.019529507592653594
+        },
+        "sf.org.numMetricTimeSeriesCreated": {
+          "sum": 217.34203746899396,
+          "reductionVsA": 0.013841315819658528
+        }
       }
     }
   }
