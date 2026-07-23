@@ -1,0 +1,13 @@
+# 秘密情報（絶対にコミットしない）
+.env
+*.token
+
+# 台帳（生データ。数百MBになる）
+ledger/
+*.jsonl
+!results/**/*.summary.jsonl
+
+# 解析の中間生成物
+results/raw/
+node_modules/
+.DS_Store
