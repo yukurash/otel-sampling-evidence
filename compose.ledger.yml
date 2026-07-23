@@ -1,0 +1,20 @@
+# OpenTelemetry Demo の compose.yaml に重ねる override。
+#   docker compose -f <demo>/compose.yaml -f compose.ledger.yml up -d
+# 実行は scripts/stack.mjs 経由（絶対パスを環境変数で渡すため）。
+#
+# やっていること:
+#   1. 台帳の出力先 /ledger をホストにバインド
+#   2. Collector のメモリ上限を引き上げる（file exporter 8本 + tail_sampling のバッファ）
+#   3. Splunk 送信用の環境変数を Collector に渡す（Phase 4 用。未設定でも起動する）
+
+services:
+  otel-collector:
+    volumes:
+      - ${LEDGER_HOST_DIR:?LEDGER_HOST_DIR is required}:/ledger
+    deploy:
+      resources:
+        limits:
+          memory: ${COLLECTOR_MEM:-2G}
+    environment:
+      - SPLUNK_REALM=${SPLUNK_REALM:-}
+      - SPLUNK_ACCESS_TOKEN=${SPLUNK_ACCESS_TOKEN:-}
