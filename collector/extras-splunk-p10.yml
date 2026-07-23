@@ -1,0 +1,27 @@
+# Phase 4 用: 確率10%サンプリングを通してから Splunk APM へ送る。
+exporters:
+  signalfx:
+    access_token: "${env:SPLUNK_ACCESS_TOKEN}"
+    realm: "${env:SPLUNK_REALM}"
+    sync_host_metadata: true
+  otlphttp/splunk:
+    traces_endpoint: "https://ingest.${env:SPLUNK_REALM}.signalfx.com/v2/trace/otlp"
+    headers:
+      X-SF-Token: "${env:SPLUNK_ACCESS_TOKEN}"
+
+processors:
+  probabilistic_sampler/p10:
+    sampling_percentage: 10
+    mode: proportional
+    sampling_precision: 4
+    fail_closed: true
+
+service:
+  pipelines:
+    traces:
+      # span_metrics より前にサンプラを置く。ここが順序の勘所で、
+      # 後ろに置くと APM のメトリクスだけ全量のまま残ってしまう。
+      processors: [resourcedetection, memory_limiter, transform/sanitize_spans, probabilistic_sampler/p10]
+      exporters: [span_metrics, otlphttp/splunk]
+    metrics:
+      exporters: [signalfx]

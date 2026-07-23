@@ -1,0 +1,20 @@
+# Phase 4（Splunk 側の観測）用: 条件A = サンプリング無しで Splunk APM へ送る。
+#
+# 本計測（並列7条件）とは別に、UI 側の壊れ方を見るための逐次ラン。
+# 7条件を同時に送ると APM 側で同じトレースが7重になるので、送るのは常に1条件だけ。
+exporters:
+  signalfx:
+    access_token: "${env:SPLUNK_ACCESS_TOKEN}"
+    realm: "${env:SPLUNK_REALM}"
+    sync_host_metadata: true
+  otlphttp/splunk:
+    traces_endpoint: "https://ingest.${env:SPLUNK_REALM}.signalfx.com/v2/trace/otlp"
+    headers:
+      X-SF-Token: "${env:SPLUNK_ACCESS_TOKEN}"
+
+service:
+  pipelines:
+    traces:
+      exporters: [span_metrics, otlphttp/splunk]
+    metrics:
+      exporters: [signalfx]

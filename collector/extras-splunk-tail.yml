@@ -1,0 +1,35 @@
+# Phase 4 用: tail_sampling を通してから Splunk APM へ送る。
+# エラーと遅いトレースは100%残し、残りは5%。
+exporters:
+  signalfx:
+    access_token: "${env:SPLUNK_ACCESS_TOKEN}"
+    realm: "${env:SPLUNK_REALM}"
+    sync_host_metadata: true
+  otlphttp/splunk:
+    traces_endpoint: "https://ingest.${env:SPLUNK_REALM}.signalfx.com/v2/trace/otlp"
+    headers:
+      X-SF-Token: "${env:SPLUNK_ACCESS_TOKEN}"
+
+processors:
+  tail_sampling:
+    decision_wait: 10s
+    num_traces: 100000
+    expected_new_traces_per_sec: 300
+    policies:
+      - name: keep-errors
+        type: status_code
+        status_code: { status_codes: [ERROR] }
+      - name: keep-slow
+        type: latency
+        latency: { threshold_ms: 500 }
+      - name: sample-the-rest
+        type: probabilistic
+        probabilistic: { sampling_percentage: 5 }
+
+service:
+  pipelines:
+    traces:
+      processors: [resourcedetection, memory_limiter, transform/sanitize_spans, tail_sampling]
+      exporters: [span_metrics, otlphttp/splunk]
+    metrics:
+      exporters: [signalfx]
