@@ -6,6 +6,12 @@
 #   1. 台帳の出力先 /ledger をホストにバインド
 #   2. Collector のメモリ上限を引き上げる（file exporter 8本 + tail_sampling のバッファ）
 #   3. Splunk 送信用の環境変数を Collector に渡す（Phase 4 用。未設定でも起動する）
+#   4. 障害を注入するサービスのメモリ上限を引き上げる
+#
+# 4 の理由: demo の既定は product-catalog / checkout が 20MiB と非常に小さい。
+# 障害を注入するとエラー用の span event やログで確保が増え、上限に張り付いて
+# GC スラッシングを起こす（実測で CPU 1000%、frontend が 504 を返す状態になった）。
+# これは「サンプリングの影響」とは無関係のノイズなので、先に潰しておく。
 
 services:
   otel-collector:
@@ -18,3 +24,21 @@ services:
     environment:
       - SPLUNK_REALM=${SPLUNK_REALM:-}
       - SPLUNK_ACCESS_TOKEN=${SPLUNK_ACCESS_TOKEN:-}
+
+  product-catalog:
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+
+  checkout:
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+
+  recommendation:
+    deploy:
+      resources:
+        limits:
+          memory: 512M
