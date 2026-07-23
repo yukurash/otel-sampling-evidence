@@ -2,6 +2,9 @@
 .env
 *.token
 
+# 記事ドラフトは公開しない（Zennで仕上げる）
+article/
+
 # 台帳（生データ。1ランで数GBになる）
 ledger/
 
