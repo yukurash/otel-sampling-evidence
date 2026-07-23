@@ -14,7 +14,7 @@ const fig = JSON.parse(readFileSync(resolve(REPO_ROOT, "results", "figures.json"
 const outDir = resolve(REPO_ROOT, "results", "charts");
 mkdirSync(outDir, { recursive: true });
 
-const W = 760, H = 430, M = { t: 46, r: 24, b: 56, l: 62 };
+const W = 800, H = 430, M = { t: 46, r: 58, b: 56, l: 62 };
 const iw = W - M.l - M.r, ih = H - M.t - M.b;
 
 // x は対数（1% と 50% を1枚に収めるため）
