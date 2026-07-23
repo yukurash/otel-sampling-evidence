@@ -1,0 +1,498 @@
+{
+  "run": "B",
+  "iters": 10000,
+  "metrics": {
+    "ESR(E1)": {
+      "n": 39,
+      "kMedian": 6,
+      "mMedian": 0,
+      "kValues": [
+        5,
+        7,
+        5,
+        6,
+        6,
+        7,
+        6,
+        5,
+        7,
+        9,
+        7,
+        9,
+        7,
+        6,
+        7,
+        6,
+        4,
+        5,
+        6,
+        5,
+        5,
+        6,
+        8,
+        6,
+        6,
+        5,
+        5,
+        6,
+        5,
+        3,
+        7,
+        6,
+        5,
+        5,
+        9,
+        7,
+        6,
+        6,
+        6
+      ],
+      "mValues": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "byCondition": {
+        "A": {
+          "point": 1,
+          "lo": 1,
+          "hi": 1,
+          "n": 39,
+          "nBlocks": 8,
+          "wilson": [
+            0.9103331462541179,
+            1
+          ],
+          "predByMedian": 1,
+          "predByIncident": 1
+        },
+        "p50": {
+          "point": 1,
+          "lo": 1,
+          "hi": 1,
+          "n": 39,
+          "nBlocks": 8,
+          "wilson": [
+            0.9103331462541179,
+            1
+          ],
+          "predByMedian": 0.984375,
+          "predByIncident": 0.9789162660256411
+        },
+        "p25": {
+          "point": 0.8205128205128205,
+          "lo": 0.7368421052631579,
+          "hi": 0.9,
+          "n": 39,
+          "nBlocks": 8,
+          "wilson": [
+            0.6733195433421101,
+            0.9102273452823244
+          ],
+          "predByMedian": 0.822021484375,
+          "predByIncident": 0.8145238436185397
+        },
+        "p10": {
+          "point": 0.5128205128205128,
+          "lo": 0.4,
+          "hi": 0.6410256410256411,
+          "n": 39,
+          "nBlocks": 8,
+          "wilson": [
+            0.3619936288121113,
+            0.661348246732866
+          ],
+          "predByMedian": 0.46855899999999995,
+          "predByIncident": 0.46821108007692264
+        },
+        "p05": {
+          "point": 0.38461538461538464,
+          "lo": 0.325,
+          "hi": 0.43243243243243246,
+          "n": 39,
+          "nBlocks": 8,
+          "wilson": [
+            0.24891373462867739,
+            0.5410093854665262
+          ],
+          "predByMedian": 0.2649081093750002,
+          "predByIncident": 0.2662660240906953
+        },
+        "p01": {
+          "point": 0.10256410256410256,
+          "lo": 0.02702702702702703,
+          "hi": 0.175,
+          "n": 39,
+          "nBlocks": 8,
+          "wilson": [
+            0.040613313438282304,
+            0.23578854466741894
+          ],
+          "predByMedian": 0.058519850599,
+          "predByIncident": 0.059171105880801024
+        },
+        "tail": {
+          "point": 1,
+          "lo": 1,
+          "hi": 1,
+          "n": 39,
+          "nBlocks": 8,
+          "wilson": [
+            0.9103331462541179,
+            1
+          ],
+          "predByMedian": null,
+          "predByIncident": null
+        }
+      }
+    },
+    "ESR(E3)": {
+      "n": 0,
+      "kMedian": 0,
+      "mMedian": 0,
+      "kValues": [],
+      "mValues": [],
+      "byCondition": {
+        "A": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "p50": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "p25": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "p10": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "p05": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "p01": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "tail": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": null,
+          "predByIncident": null
+        }
+      }
+    },
+    "FER(E2)": {
+      "n": 33,
+      "kMedian": 6,
+      "mMedian": 2,
+      "kValues": [
+        5,
+        5,
+        6,
+        6,
+        7,
+        6,
+        5,
+        9,
+        7,
+        6,
+        7,
+        6,
+        4,
+        5,
+        6,
+        5,
+        5,
+        6,
+        6,
+        5,
+        5,
+        6,
+        5,
+        3,
+        7,
+        6,
+        5,
+        5,
+        9,
+        7,
+        6,
+        6,
+        6
+      ],
+      "mValues": [
+        3,
+        1,
+        3,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        4,
+        2,
+        2,
+        4,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        1,
+        1,
+        1
+      ],
+      "byCondition": {
+        "A": {
+          "point": 0,
+          "lo": 0,
+          "hi": 0,
+          "n": 33,
+          "nBlocks": 8,
+          "wilson": [
+            0,
+            0.10426999758628748
+          ],
+          "predByMedian": 0,
+          "predByIncident": 0
+        },
+        "p50": {
+          "point": 0.21212121212121213,
+          "lo": 0.12121212121212122,
+          "hi": 0.30303030303030304,
+          "n": 33,
+          "nBlocks": 8,
+          "wilson": [
+            0.10676021531297158,
+            0.3775164499639818
+          ],
+          "predByMedian": 0.24609375,
+          "predByIncident": 0.3158587831439394
+        },
+        "p25": {
+          "point": 0.3333333333333333,
+          "lo": 0.16129032258064516,
+          "hi": 0.5,
+          "n": 33,
+          "nBlocks": 8,
+          "wilson": [
+            0.19750227676689353,
+            0.5039210557618689
+          ],
+          "predByMedian": 0.4623870849609375,
+          "predByIncident": 0.48982236602089624
+        },
+        "p10": {
+          "point": 0.30303030303030304,
+          "lo": 0.19444444444444445,
+          "hi": 0.38235294117647056,
+          "n": 33,
+          "nBlocks": 8,
+          "wilson": [
+            0.1737553142170875,
+            0.47338135149872274
+          ],
+          "predByMedian": 0.37953279,
+          "predByIncident": 0.3787924484154547
+        },
+        "p05": {
+          "point": 0.36363636363636365,
+          "lo": 0.3225806451612903,
+          "hi": 0.3888888888888889,
+          "n": 33,
+          "nBlocks": 8,
+          "wilson": [
+            0.2218717823253408,
+            0.533838217016374
+          ],
+          "predByMedian": 0.23907956871093766,
+          "predByIncident": 0.23546606231761097
+        },
+        "p01": {
+          "point": 0.09090909090909091,
+          "lo": 0.02857142857142857,
+          "hi": 0.15789473684210525,
+          "n": 33,
+          "nBlocks": 8,
+          "wilson": [
+            0.031403941517296155,
+            0.23572605650784817
+          ],
+          "predByMedian": 0.0573553055720799,
+          "predByIncident": 0.056010077320389144
+        },
+        "tail": {
+          "point": 0,
+          "lo": 0,
+          "hi": 0,
+          "n": 33,
+          "nBlocks": 8,
+          "wilson": [
+            0,
+            0.10426999758628748
+          ],
+          "predByMedian": null,
+          "predByIncident": null
+        }
+      }
+    },
+    "FER(E3)": {
+      "n": 0,
+      "kMedian": 0,
+      "mMedian": 0,
+      "kValues": [],
+      "mValues": [],
+      "byCondition": {
+        "A": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "p50": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "p25": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "p10": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "p05": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "p01": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": 0,
+          "predByIncident": null
+        },
+        "tail": {
+          "point": null,
+          "lo": null,
+          "hi": null,
+          "n": 0,
+          "nBlocks": 0,
+          "predByMedian": null,
+          "predByIncident": null
+        }
+      }
+    }
+  }
+}

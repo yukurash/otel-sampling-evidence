@@ -1,0 +1,3798 @@
+{
+  "run": "B",
+  "conditions": [
+    "A",
+    "p50",
+    "p25",
+    "p10",
+    "p05",
+    "p01",
+    "tail"
+  ],
+  "rows": [
+    {
+      "run": "B",
+      "idx": 0,
+      "kind": "noise",
+      "block": -1,
+      "traces": 52,
+      "k": {
+        "e1": 0,
+        "e2_err": 0,
+        "m2": 8,
+        "e3": 0,
+        "m3": 28
+      },
+      "cond": {
+        "A": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 52
+        },
+        "p50": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 31
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 15
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 15
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 1,
+      "kind": "noise",
+      "block": -1,
+      "traces": 40,
+      "k": {
+        "e1": 0,
+        "e2_err": 0,
+        "m2": 7,
+        "e3": 0,
+        "m3": 23
+      },
+      "cond": {
+        "A": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 40
+        },
+        "p50": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 18
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 6
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 2,
+      "kind": "noise",
+      "block": -1,
+      "traces": 36,
+      "k": {
+        "e1": 0,
+        "e2_err": 0,
+        "m2": 6,
+        "e3": 0,
+        "m3": 20
+      },
+      "cond": {
+        "A": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 36
+        },
+        "p50": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 21
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 3,
+      "kind": "noise",
+      "block": -1,
+      "traces": 41,
+      "k": {
+        "e1": 0,
+        "e2_err": 0,
+        "m2": 6,
+        "e3": 0,
+        "m3": 25
+      },
+      "cond": {
+        "A": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 41
+        },
+        "p50": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 18
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 6
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "tail": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 7
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 0,
+      "kind": "fault",
+      "block": 0,
+      "traces": 48,
+      "k": {
+        "e1": 5,
+        "e2_err": 5,
+        "m2": 3,
+        "e3": 0,
+        "m3": 31
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 48
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 16
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 6
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 1,
+      "kind": "fault",
+      "block": 0,
+      "traces": 42,
+      "k": {
+        "e1": 0,
+        "e2_err": 0,
+        "m2": 7,
+        "e3": 0,
+        "m3": 25
+      },
+      "cond": {
+        "A": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 42
+        },
+        "p50": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 23
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 14
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 4
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 8
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 2,
+      "kind": "fault",
+      "block": 0,
+      "traces": 41,
+      "k": {
+        "e1": 7,
+        "e2_err": 7,
+        "m2": 0,
+        "e3": 0,
+        "m3": 24
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 41
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 28
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 6
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 3,
+      "kind": "fault",
+      "block": 0,
+      "traces": 39,
+      "k": {
+        "e1": 5,
+        "e2_err": 5,
+        "m2": 1,
+        "e3": 0,
+        "m3": 23
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 39
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 20
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 7
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 4,
+      "kind": "fault",
+      "block": 0,
+      "traces": 44,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 3,
+        "e3": 0,
+        "m3": 27
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 44
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 19
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 5,
+      "kind": "fault",
+      "block": 1,
+      "traces": 38,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 1,
+        "e3": 0,
+        "m3": 22
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 38
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 20
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 5
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 6,
+      "kind": "fault",
+      "block": 1,
+      "traces": 47,
+      "k": {
+        "e1": 7,
+        "e2_err": 7,
+        "m2": 2,
+        "e3": 0,
+        "m3": 29
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 47
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 19
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 8
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 14
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 7,
+      "kind": "fault",
+      "block": 1,
+      "traces": 39,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 1,
+        "e3": 0,
+        "m3": 23
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 39
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 19
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 11
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 8,
+      "kind": "fault",
+      "block": 1,
+      "traces": 39,
+      "k": {
+        "e1": 5,
+        "e2_err": 5,
+        "m2": 1,
+        "e3": 0,
+        "m3": 23
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 39
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 18
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 8
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 1
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 7
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 9,
+      "kind": "fault",
+      "block": 1,
+      "traces": 44,
+      "k": {
+        "e1": 7,
+        "e2_err": 7,
+        "m2": 0,
+        "e3": 0,
+        "m3": 26
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 44
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 26
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 16
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 5
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 15
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 10,
+      "kind": "fault",
+      "block": 2,
+      "traces": 54,
+      "k": {
+        "e1": 9,
+        "e2_err": 9,
+        "m2": 1,
+        "e3": 0,
+        "m3": 36
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 54
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 27
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 11,
+      "kind": "fault",
+      "block": 2,
+      "traces": 48,
+      "k": {
+        "e1": 7,
+        "e2_err": 7,
+        "m2": 2,
+        "e3": 0,
+        "m3": 30
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 48
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 27
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 1
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 14
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 12,
+      "kind": "fault",
+      "block": 2,
+      "traces": 42,
+      "k": {
+        "e1": 9,
+        "e2_err": 9,
+        "m2": 0,
+        "e3": 0,
+        "m3": 26
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 42
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 17
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 7
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 5
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p01": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 15
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 13,
+      "kind": "fault",
+      "block": 2,
+      "traces": 42,
+      "k": {
+        "e1": 7,
+        "e2_err": 7,
+        "m2": 0,
+        "e3": 0,
+        "m3": 23
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 42
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 21
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 5
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 14,
+      "kind": "fault",
+      "block": 2,
+      "traces": 41,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 1,
+        "e3": 0,
+        "m3": 25
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 41
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 25
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 14
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 8
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 15,
+      "kind": "fault",
+      "block": 3,
+      "traces": 47,
+      "k": {
+        "e1": 7,
+        "e2_err": 7,
+        "m2": 1,
+        "e3": 0,
+        "m3": 31
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 47
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 29
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 17
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 7
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 5
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 16,
+      "kind": "fault",
+      "block": 3,
+      "traces": 47,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 2,
+        "e3": 0,
+        "m3": 27
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 47
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 20
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 13
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 17,
+      "kind": "fault",
+      "block": 3,
+      "traces": 39,
+      "k": {
+        "e1": 4,
+        "e2_err": 4,
+        "m2": 3,
+        "e3": 0,
+        "m3": 23
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 39
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 19
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 18,
+      "kind": "fault",
+      "block": 3,
+      "traces": 41,
+      "k": {
+        "e1": 5,
+        "e2_err": 5,
+        "m2": 2,
+        "e3": 0,
+        "m3": 25
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 41
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 20
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 6
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 19,
+      "kind": "fault",
+      "block": 3,
+      "traces": 43,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 2,
+        "e3": 0,
+        "m3": 27
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 43
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 23
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 13
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 6
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p01": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 20,
+      "kind": "fault",
+      "block": 4,
+      "traces": 43,
+      "k": {
+        "e1": 5,
+        "e2_err": 5,
+        "m2": 2,
+        "e3": 0,
+        "m3": 26
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 43
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 24
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 21,
+      "kind": "fault",
+      "block": 4,
+      "traces": 49,
+      "k": {
+        "e1": 5,
+        "e2_err": 5,
+        "m2": 2,
+        "e3": 0,
+        "m3": 30
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 49
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 23
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 22,
+      "kind": "fault",
+      "block": 4,
+      "traces": 44,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 1,
+        "e3": 0,
+        "m3": 26
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 44
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 17
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 14
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 7
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 11
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 23,
+      "kind": "fault",
+      "block": 4,
+      "traces": 45,
+      "k": {
+        "e1": 8,
+        "e2_err": 8,
+        "m2": 0,
+        "e3": 0,
+        "m3": 27
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 45
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 18
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 8
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 13
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 24,
+      "kind": "fault",
+      "block": 4,
+      "traces": 39,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 0,
+        "e3": 0,
+        "m3": 20
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 39
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 17
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 8
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 25,
+      "kind": "fault",
+      "block": 5,
+      "traces": 44,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 2,
+        "e3": 0,
+        "m3": 28
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 44
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 24
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 8
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 26,
+      "kind": "fault",
+      "block": 5,
+      "traces": 45,
+      "k": {
+        "e1": 5,
+        "e2_err": 5,
+        "m2": 2,
+        "e3": 0,
+        "m3": 26
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 45
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 20
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 27,
+      "kind": "fault",
+      "block": 5,
+      "traces": 48,
+      "k": {
+        "e1": 5,
+        "e2_err": 5,
+        "m2": 4,
+        "e3": 0,
+        "m3": 27
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 48
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 22
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 5
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 28,
+      "kind": "fault",
+      "block": 5,
+      "traces": 49,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 2,
+        "e3": 0,
+        "m3": 29
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 49
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 20
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 5
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 29,
+      "kind": "fault",
+      "block": 5,
+      "traces": 47,
+      "k": {
+        "e1": 5,
+        "e2_err": 5,
+        "m2": 2,
+        "e3": 0,
+        "m3": 29
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 47
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 27
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 30,
+      "kind": "fault",
+      "block": 6,
+      "traces": 44,
+      "k": {
+        "e1": 3,
+        "e2_err": 3,
+        "m2": 4,
+        "e3": 0,
+        "m3": 25
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 44
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 21
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 8
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 31,
+      "kind": "fault",
+      "block": 6,
+      "traces": 45,
+      "k": {
+        "e1": 7,
+        "e2_err": 7,
+        "m2": 1,
+        "e3": 0,
+        "m3": 26
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 45
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 20
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 5
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 32,
+      "kind": "fault",
+      "block": 6,
+      "traces": 45,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 1,
+        "e3": 0,
+        "m3": 26
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 45
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 27
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 5
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 33,
+      "kind": "fault",
+      "block": 6,
+      "traces": 43,
+      "k": {
+        "e1": 5,
+        "e2_err": 5,
+        "m2": 2,
+        "e3": 0,
+        "m3": 25
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 43
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 18
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 34,
+      "kind": "fault",
+      "block": 6,
+      "traces": 45,
+      "k": {
+        "e1": 5,
+        "e2_err": 5,
+        "m2": 2,
+        "e3": 0,
+        "m3": 27
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 45
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 26
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 11
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 5
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 8
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 35,
+      "kind": "fault",
+      "block": 7,
+      "traces": 57,
+      "k": {
+        "e1": 9,
+        "e2_err": 9,
+        "m2": 2,
+        "e3": 0,
+        "m3": 39
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 57
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 33
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 16
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 8
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 15
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 36,
+      "kind": "fault",
+      "block": 7,
+      "traces": 51,
+      "k": {
+        "e1": 7,
+        "e2_err": 7,
+        "m2": 3,
+        "e3": 0,
+        "m3": 33
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 51
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 27
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 16
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 8
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p01": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 14
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 37,
+      "kind": "fault",
+      "block": 7,
+      "traces": 41,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 1,
+        "e3": 0,
+        "m3": 24
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 41
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 27
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 13
+        },
+        "p10": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 4
+        },
+        "p05": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": false,
+          "e2_claim": true,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 2
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 1
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 38,
+      "kind": "fault",
+      "block": 7,
+      "traces": 40,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 1,
+        "e3": 0,
+        "m3": 24
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 40
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 22
+        },
+        "p25": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 11
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 5
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 10
+        }
+      }
+    },
+    {
+      "run": "B",
+      "idx": 39,
+      "kind": "fault",
+      "block": 7,
+      "traces": 43,
+      "k": {
+        "e1": 6,
+        "e2_err": 6,
+        "m2": 1,
+        "e3": 0,
+        "m3": 26
+      },
+      "cond": {
+        "A": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 43
+        },
+        "p50": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 19
+        },
+        "p25": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 9
+        },
+        "p10": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 3
+        },
+        "p05": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "p01": {
+          "e1": false,
+          "e2_err_alive": false,
+          "e2_ok_alive": false,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": false,
+          "survivingTraces": 0
+        },
+        "tail": {
+          "e1": true,
+          "e2_err_alive": true,
+          "e2_ok_alive": true,
+          "e2_claim": false,
+          "e3": false,
+          "e3_err_alive": false,
+          "e3_ctrl_alive": true,
+          "survivingTraces": 12
+        }
+      }
+    }
+  ]
+}

@@ -78,10 +78,15 @@ function chart({ title, subtitle, series, yLabel }) {
 const c = fig.figures.esrCurve;
 const files = [];
 
-// 図1: 証拠生存率
-const esrSeries = Object.keys(c.measured)
-  .filter((n) => n.startsWith("ESR"))
-  .map((n) => ({ label: `${n}  k=${c.kMedian[n]}`, measured: c.measured[n], predicted: c.predicted[n], tail: c.tail[n] }));
+// どの系列を載せるか。同じ図に並べても意味がある組だけ選ぶ。
+const pick = (key, label) =>
+  c.measured[key] ? { label, measured: c.measured[key], predicted: c.predicted[key], tail: c.tail[key] } : null;
+
+// 図1: 証拠生存率（同じラン＝同じトラフィック条件で比べる）
+const esrSeries = [
+  pick("ESR(E1)@A", `単一トレース型  k=${c.kMedian["ESR(E1)@A"]}`),
+  pick("ESR(E3)@A", `不在証明型  k=${c.kMedian["ESR(E3)@A"]}, m=${c.mMedian["ESR(E3)@A"]}`),
+].filter(Boolean);
 if (esrSeries.length) {
   const svg = chart({
     title: "サンプリング率と、根因を断定できる証拠が残る割合",
@@ -93,10 +98,12 @@ if (esrSeries.length) {
   files.push("fig1-esr-curve.svg");
 }
 
-// 図2: 偽証拠率
-const ferSeries = Object.keys(c.measured)
-  .filter((n) => n.startsWith("FER"))
-  .map((n) => ({ label: `${n}  m=${c.kMedian[n]}`, measured: c.measured[n], predicted: c.predicted[n], tail: c.tail[n] }));
+// 図2: 偽証拠率。同じ「不在証明型」で、対照の本数 m だけが違う2つを並べる。
+// ここが記事の山場なので、この2本以外は載せない。
+const ferSeries = [
+  pick("FER(E2)@B", `対照が少ない  m=${c.mMedian["FER(E2)@B"]}（決済の成功）`),
+  pick("FER(E3)@A", `対照が多い  m=${c.mMedian["FER(E3)@A"]}（他商品の成功）`),
+].filter(Boolean);
 if (ferSeries.length) {
   const svg = chart({
     title: "「他では起きていない」が偽のまま成立してしまう割合",
