@@ -14,6 +14,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { REPO_ROOT } from "./lib/env.mjs";
+import { PRED } from "./lib/predict.mjs";
 
 const args = process.argv.slice(2);
 const get = (f, d) => (args.includes(f) ? args[args.indexOf(f) + 1] : d);
@@ -79,33 +80,44 @@ function clusterBootstrap(rows, numerator) {
   };
 }
 
-// 各指標の「分母」と「分子」の定義は evidence/definitions.md と対応している
+// 各指標の「分母」「分子」「予測式」の定義。evidence/definitions.md と対応している。
+//
+// 予測は2つ出す。
+//   predByMedian    … k の中央値1つを式に入れた値。手計算でやるならこれ
+//   predByIncident  … インシデントごとの k で計算して平均した値。こちらが正しい期待値
+// この2つがズレる分だけ、「代表値で計算する」やり方が間違っているということになる。
+//
+// FER は「誤った主張が成立してしまう確率」なので、
+//   対照が全部消える (1-p)^m だけでなく、**エラー側の証拠が生き残る**ことも要る。
+//   証拠が全部消えたら人は「見えない」と気づくだけで、誤った断定はしない。
+//   だから FER_pred = (1-(1-p)^k) × (1-p)^m。
 const METRICS = {
   "ESR(E1)": {
     denom: (r) => r.k.e1 >= 1,
     num: (c) => (r) => r.cond[c].e1,
     kOf: (r) => r.k.e1,
-    pred: (p, k) => 1 - Math.pow(1 - p, k),
+    mOf: () => 0,
   },
   "ESR(E3)": {
     denom: (r) => r.k.e3 >= 1 && r.k.m3 >= 1,
     num: (c) => (r) => r.cond[c].e3,
     kOf: (r) => r.k.e3,
-    pred: (p, k) => 1 - Math.pow(1 - p, k),
+    mOf: (r) => r.k.m3,
   },
   "FER(E2)": {
     denom: (r) => r.k.e2_err >= 1 && r.k.m2 >= 1,
     num: (c) => (r) => r.cond[c].e2_claim,
-    kOf: (r) => r.k.m2,
-    pred: (p, m) => Math.pow(1 - p, m),
+    kOf: (r) => r.k.e2_err,
+    mOf: (r) => r.k.m2,
   },
   "FER(E3)": {
     denom: (r) => r.k.e3 >= 1 && r.k.m3 >= 1,
     num: (c) => (r) => r.cond[c].e3_err_alive && !r.cond[c].e3_ctrl_alive,
-    kOf: (r) => r.k.m3,
-    pred: (p, m) => Math.pow(1 - p, m),
+    kOf: (r) => r.k.e3,
+    mOf: (r) => r.k.m3,
   },
 };
+for (const [name, m] of Object.entries(METRICS)) m.pred = PRED[name];
 
 const P_OF = { A: 1.0, p50: 0.5, p25: 0.25, p10: 0.1, p05: 0.05, p01: 0.01, tail: null };
 const median = (xs) => {
@@ -113,17 +125,28 @@ const median = (xs) => {
   return a.length ? a[Math.floor(a.length / 2)] : 0;
 };
 
+const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
+
 const out = { run: runKey, iters: ITERS, metrics: {} };
 for (const [name, m] of Object.entries(METRICS)) {
   const rows = fault.filter(m.denom);
   const kMed = median(rows.map(m.kOf));
-  out.metrics[name] = { n: rows.length, kMedian: kMed, byCondition: {} };
+  const mMed = median(rows.map(m.mOf));
+  out.metrics[name] = {
+    n: rows.length,
+    kMedian: kMed,
+    mMedian: mMed,
+    kValues: rows.map(m.kOf),
+    mValues: rows.map(m.mOf),
+    byCondition: {},
+  };
   for (const c of CONDITIONS) {
     const r = clusterBootstrap(rows, m.num(c));
     const p = P_OF[c];
     out.metrics[name].byCondition[c] = {
       ...r,
-      predicted: p == null ? null : m.pred(p, kMed),
+      predByMedian: p == null ? null : m.pred(p, kMed, mMed),
+      predByIncident: p == null ? null : mean(rows.map((row) => m.pred(p, m.kOf(row), m.mOf(row)))),
     };
   }
 }
@@ -135,13 +158,13 @@ writeFileSync(
 
 const f = (x) => (x == null ? "  -  " : (100 * x).toFixed(1).padStart(5));
 for (const [name, m] of Object.entries(out.metrics)) {
-  console.log(`\n=== ${name}  n=${m.n}  k(中央値)=${m.kMedian} ===`);
-  console.log(`条件      実測    ブートストラップ95%CI    Wilson95%CI(参考)   k予測`);
+  console.log(`\n=== ${name}  n=${m.n}  k(中央値)=${m.kMedian}  m(中央値)=${m.mMedian} ===`);
+  console.log(`条件      実測    ブートストラップ95%CI   Wilson(参考)      中央値で予測  区間ごとに予測`);
   for (const c of CONDITIONS) {
     const r = m.byCondition[c];
     console.log(
-      `${c.padEnd(8)} ${f(r.point)}%   [${f(r.lo)}, ${f(r.hi)}]      ` +
-      `[${f(r.wilson?.[0])}, ${f(r.wilson?.[1])}]     ${f(r.predicted)}%`
+      `${c.padEnd(8)} ${f(r.point)}%   [${f(r.lo)}, ${f(r.hi)}]     ` +
+      `[${f(r.wilson?.[0])}, ${f(r.wilson?.[1])}]     ${f(r.predByMedian)}%       ${f(r.predByIncident)}%`
     );
   }
 }

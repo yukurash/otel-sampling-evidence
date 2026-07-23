@@ -1,0 +1,10 @@
+{
+  "run": "A",
+  "traffic": {
+    "checkout": 4,
+    "viewFailing": 4,
+    "viewOther": 12
+  },
+  "startMs": 1784782266025,
+  "endMs": 1784782506142
+}
